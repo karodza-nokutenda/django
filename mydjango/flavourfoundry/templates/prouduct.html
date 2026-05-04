@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f5f7fa;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #0f172a;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        /* HERO */
+        header {
+            background: linear-gradient(to right, #0f172a, #1e293b);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 40px;
+        }
+
+        header p {
+            margin-top: 10px;
+            font-size: 18px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #38bdf8;
+            color: black;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .btn:hover {
+            background: white;
+        }
+
+        /* SECTIONS */
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .section {
+            margin: 40px 0;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+            color: #0f172a;
+        }
+
+        /* CARDS */
+        .cards {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            flex: 1;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        /* GALLERY */
+        .gallery {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .gallery img {
+            width: 32%;
+            border-radius: 10px;
+        }
+
+        /* CONTACT */
+        .contact {
+            background: #0f172a;
+            color: white;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #0f172a;
+            color: white;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#projects">Projects</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HERO -->
+<header id="home">
+    <h1>TechNova</h1>
+    <p>Building modern digital solutions for the future</p>
+    <a href="#services" class="btn">Get Started</a>
+</header>
+
+<div class="container">
+
+    <!-- SERVICES -->
+    <div id="services" class="section">
+        <h2>Our Services</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Web Development</h3>
+                <p>We create fast and responsive websites.</p>
+            </div>
+
+            <div class="card">
+                <h3>App Development</h3>
+                <p>We build mobile apps for Android and iOS.</p>
+            </div>
+
+            <div class="card">
+                <h3>UI/UX Design</h3>
+                <p>We design user-friendly digital experiences.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div id="projects" class="section">
+        <h2>Our Projects</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>E-Commerce Website</h3>
+                <p>Online store with payment integration.</p>
+            </div>
+
+            <div class="card">
+                <h3>Banking App</h3>
+                <p>Secure mobile banking solution.</p>
+            </div>
+
+            <div class="card">
+                <h3>AI Chatbot</h3>
+                <p>Smart assistant for customer support.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- GALLERY -->
+    <div id="gallery" class="section">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="c:\Users\UncommonStudent\Downloads\1.jpg">
+            <img src="c:\Users\UncommonStudent\Downloads\2.jpg">
+            <img src="c:\Users\UncommonStudent\Downloads\3.jpg">
+        </div>
+    </div>
+
+    <!-- CONTACT -->
+    <div id="contact" class="section">
+        <div class="contact">
+            <h2>Contact Us</h2>
+            <p>Email: technova@gmail.com</p>
+            <p>Location: Harare, Zimbabwe</p>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 TechNova</p>
+</footer>
+
+</body>
+</html>

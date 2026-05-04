@@ -1,23 +1,205 @@
-{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>website</title>
-</head>
-<body>
-  <h1>my products catalogue<h1>
-    <div>
-<div style="display: flex;flex-wrap: wrap;justify-content: center;">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nokutenda Portfolio</title>
 
-  <img src="c:\Users\UncommonStudent\Downloads\skirt.jpeg" width= "600px" height="700px">
- <p>skirt</p>
- <p>$5.00</p>
-  <img src="c:\Users\UncommonStudent\Downloads\garment.jpeg" width="600px" height="700px">
- <p>garment</p>
- <p>$6.00</p>
-</div>
-</div>
+<style>
+* {    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f4f6f9;
+}
+
+/* NAVBAR */
+header {
+    background: #1e3a8a;
+    padding: 15px 40px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') center/cover;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero button {
+    padding: 10px 20px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* SECTIONS */
+.section {
+    padding: 100px 40px;
+    text-align: center;
+}
+
+/* SERVICES */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    width: 250px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* CONTACT */
+.form-box {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 350px;
+    margin: auto;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button.submit {
+    width: 100%;
+    background: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #1e3a8a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>Nokutenda</h2>
+        <div>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HOME -->
+<section id="home" class="hero">
+    <div>
+        <h1>Welcome to My Website</h1>
+        <p>I build modern digital experiences</p>
+        <button onclick="welcome()">Get Started</button>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="section">
+    <h2>My Services</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Clean and modern UI design.</p>
+        </div>
+
+        <div class="card">
+            <h3>Development</h3>
+            <p>Responsive and functional websites.</p>
+        </div>
+
+        <div class="card">
+            <h3>UI/UX</h3>
+            <p>Great user experiences.</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <div class="form-box">
+        <form onsubmit="sendMessage(event)">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="submit">Send</button>
+        </form>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Nokutenda</p>
+</footer>
+
+<script>
+// Welcome button
+function welcome() {
+    alert("Welcome to my website 🚀");
+}
+
+// Contact form
+function sendMessage(event) {
+    event.preventDefault();
+    alert("Message sent successfully ✅");
+}
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href"))
+            .scrollIntoView({ behavior: "smooth" });
+    });
+});
+</script>
+
 </body>
 </html>
